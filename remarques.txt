@@ -1,0 +1,4 @@
+zidt hedhe asa a dependency or smth bch m5adam dr_mp3
+curl -sSL https://raw.githubusercontent.com/mackron/dr_libs/refs/heads/master/dr_mp3.h -o include/dr_mp3.h
+
+sudo dnf install mpg123
